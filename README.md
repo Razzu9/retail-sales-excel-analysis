@@ -39,6 +39,7 @@ The dataset contains fictional retail transactions created for portfolio and lea
 - Data quality management.
 
 ## Dashboard Preview
+
 ![Retail Sales Dashboard](dashboard-preview.png)
 
 ## Disclaimer
