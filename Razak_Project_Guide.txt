@@ -1,0 +1,39 @@
+RAZAK - RETAIL SALES DATA CLEANING & REPORTING
+================================================
+
+FILES
+- Razak_Retail_Sales_Portfolio_Project.xlsx: Full workbook with Raw Data, Cleaned Data, Analysis, Dashboard and Start Here tabs.
+- Razak_Retail_Sales_Raw_Dataset.csv: Raw practice dataset for importing into Excel.
+- This guide: Project explanation and suggested portfolio talking points.
+
+DATASET
+- 300 unique fictional orders, plus 8 deliberately duplicated rows (308 raw rows).
+- Dates span 2025.
+- All customers, orders and sales values are fictional.
+
+CLEANING STEPS
+1. Deduplicate using Order ID, retaining the first occurrence.
+2. Standardize dates to a consistent Excel date format.
+3. Trim spaces and standardize product and region capitalization.
+4. Replace blank customer names with 'Unknown' rather than inventing identities.
+5. Calculate Net Sales = Quantity * Unit Price * (1 - Discount).
+
+ANALYSIS
+- Total net sales, unique orders, average order value and units sold.
+- Monthly sales, category sales, regional sales and channel sales.
+- Dashboard charts are linked to the Analysis sheet.
+
+HOW TO USE IN EXCEL 2021
+1. Open the XLSX file and enable editing if prompted.
+2. Start on 'Start Here'.
+3. Inspect 'Raw Data' and note the deliberate data-quality issues.
+4. Compare with 'Cleaned Data'.
+5. Review formula-driven summaries on 'Analysis'.
+6. Open 'Dashboard' and explore the charts.
+7. Practice explaining why each cleaning decision was made.
+
+HONEST PORTFOLIO DESCRIPTION
+"Created a retail sales data-cleaning and reporting project using a synthetic dataset. Removed duplicate order IDs, standardized date and text fields, documented missing customer names, calculated net sales, and summarized performance by month, category, region and channel in an Excel dashboard."
+
+IMPORTANT
+This is a practice portfolio project using synthetic data. Do not claim that it was paid client work or that it improved a real business.
