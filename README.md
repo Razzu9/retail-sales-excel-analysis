@@ -38,6 +38,9 @@ The dataset contains fictional retail transactions created for portfolio and lea
 - Dashboard presentation.
 - Data quality management.
 
+## Dashboard Preview
+![Retail Sales Dashboard](dashboard-preview.png)
+
 ## Disclaimer
 This is an independent practice portfolio project using synthetic data. It is not paid client work.
 
